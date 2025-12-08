@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Product Detail - Men's Long Sleeve T-shirt</title>
+    <script src="https://cdn.tailwindcss.com"></script>z
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="pcss.css">
+</head>
+<body class="min-h-screen">
+
+    <header class="bg-white shadow-md">
+
+        <nav>
+            <a href="Home page.html">Home</a> |
+            <a href="Category.html">Shop</a> |
+            <a href="Product Detail.html">Product</a> |
+            <a href="Shopping Cart.html">Cart</a>
+        </nav>
+
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-8">
+                <a href="#" class="flex items-center text-xl font-bold text-primary-blue">
+                    <i data-lucide="package" class="w-6 h-6 mr-1"></i> Brand
+                </a>
+                <div class="hidden lg:flex items-center border border-gray-200 rounded-lg overflow-hidden">
+                    <input type="text" placeholder="Search" class="px-4 py-2 w-72 focus:outline-none text-sm">
+                    <select class="px-3 py-2 bg-gray-50 border-l border-gray-200 text-sm focus:outline-none">
+                        <option>All category</option>
+                        <option>Clothing</option>
+                        <option>Electronics</option>
+                    </select>
+                    <button class="bg-primary-blue text-white p-2.5 hover:bg-blue-700 transition duration-150">
+                        <i data-lucide="search" class="w-4 h-4"></i>
+                    </button>
+                </div>
+            </div>
+            <nav class="flex items-center space-x-4 text-sm text-gray-600">
+                <a href="#" class="flex items-center hover:text-primary-blue transition duration-150">
+                    <i data-lucide="user" class="w-5 h-5 mr-1"></i> Profile
+                </a>
+                <a href="#" class="flex items-center hover:text-primary-blue transition duration-150">
+                    <i data-lucide="message-square" class="w-5 h-5 mr-1"></i> Message
+                </a>
+                <a href="#" class="flex items-center hover:text-primary-blue transition duration-150">
+                    <i data-lucide="heart" class="w-5 h-5 mr-1"></i> Orders
+                </a>
+                <a href="#" class="flex items-center hover:text-primary-blue transition duration-150">
+                    <i data-lucide="shopping-cart" class="w-5 h-5 mr-1"></i> My cart
+                </a>
+            </nav>
+        </div>
+        <div class="bg-gray-50 border-t border-gray-200 text-gray-700 hidden lg:block">
+            <div class="container mx-auto px-4 flex items-center h-10 space-x-6 text-sm font-medium">
+                <a href="#" class="hover:text-primary-blue transition duration-150 flex items-center"><i data-lucide="menu" class="w-4 h-4 mr-1"></i> All category</a>
+                <a href="#" class="hover:text-primary-blue transition duration-150">Hot offers</a>
+                <a href="#" class="hover:text-primary-blue transition duration-150">Gift boxes</a>
+                <a href="#" class="hover:text-primary-blue transition duration-150">Projects</a>
+                <a href="#" class="hover:text-primary-blue transition duration-150">Menu Item</a>
+                <a href="#" class="hover:text-primary-blue transition duration-150 flex items-center">Help <i data-lucide="chevron-down" class="w-3 h-3 ml-1"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container mx-auto px-4 py-4 text-sm text-gray-500">
+        <p>Home / Clothing / Men's wear / <span class="text-gray-700">Summer clothing</span></p>
+    </div>
+
+    <main class="container mx-auto px-4 pb-12">
+        <div class="lg:flex lg:space-x-8 bg-white p-6 rounded-lg shadow-lg">
+            <div class="lg:w-2/5">
+                <div class="product-image bg-gray-100 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                    <img src="images/tshrit.png" onerror="this.onerror=null; this.src='https://placehold.co/400x400/CCCCCC/333333?text=Product+Image';" alt="Men's Long Sleeve T-shirt" class="object-cover w-full h-full p-8" id="main-product-image">
+                </div>
+                <div class="flex space-x-2 overflow-x-auto pb-2">
+                    <img src="https://placehold.co/60x60/f8f8f8/666666?text=1" class="w-16 h-16 border-2 border-primary-blue rounded-lg cursor-pointer hover:opacity-80 transition duration-150 thumbnail" data-src="https://placehold.co/400x400/CCCCCC/333333?text=Product+Image+1" alt="Thumbnail 1">
+                    <img src="https://placehold.co/60x60/f8f8f8/666666?text=2" class="w-16 h-16 border-2 border-transparent rounded-lg cursor-pointer hover:border-gray-400 transition duration-150 thumbnail" data-src="https://placehold.co/400x400/DDDDDD/444444?text=Product+Image+2" alt="Thumbnail 2">
+                    <img src="https://placehold.co/60x60/f8f8f8/666666?text=3" class="w-16 h-16 border-2 border-transparent rounded-lg cursor-pointer hover:border-gray-400 transition duration-150 thumbnail" data-src="https://placehold.co/400x400/EEEEEE/555555?text=Product+Image+3" alt="Thumbnail 3">
+                    <img src="https://placehold.co/60x60/f8f8f8/666666?text=4" class="w-16 h-16 border-2 border-transparent rounded-lg cursor-pointer hover:border-gray-400 transition duration-150 thumbnail" data-src="https://placehold.co/400x400/FFFFFF/666666?text=Product+Image+4" alt="Thumbnail 4">
+                    <img src="https://placehold.co/60x60/f8f8f8/666666?text=5" class="w-16 h-16 border-2 border-transparent rounded-lg cursor-pointer hover:border-gray-400 transition duration-150 thumbnail" data-src="https://placehold.co/400x400/DDDDDD/777777?text=Product+Image+5" alt="Thumbnail 5">
+                </div>
+            </div>
+
+            <div class="lg:w-2/5 mt-6 lg:mt-0">
+                <div class="text-green-600 font-semibold mb-2 flex items-center">
+                    <i data-lucide="check-circle" class="w-5 h-5 mr-1"></i> In stock
+                </div>
+                <h1 class="text-2xl font-bold text-gray-900 mb-4">Men's Long Sleeve T-shirt Cotton Base Layer Slim Muscle</h1>
+
+                <div class="flex items-center space-x-3 text-sm mb-4">
+                    <div class="flex items-center text-yellow-500">
+                        <span class="font-semibold text-base mr-1">9.3</span>
+                        <i data-lucide="star" class="w-4 h-4 fill-yellow-500"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-yellow-500"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-yellow-500"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-yellow-500"></i>
+                        <i data-lucide="star" class="w-4 h-4"></i>
+                    </div>
+                    <span class="text-gray-500 border-l pl-3">32 reviews</span>
+                    <span class="text-gray-500 border-l pl-3">154 sold</span>
+                </div>
+
+                <div class="grid grid-cols-3 gap-3 mb-6">
+                    <div class="bg-gray-100 p-3 rounded-lg text-center">
+                        <p class="text-lg font-bold text-gray-900">$98.00</p>
+                        <p class="text-xs text-gray-500">50-100 pcs</p>
+                    </div>
+                    <div class="bg-primary-blue text-white p-3 rounded-lg text-center shadow-lg">
+                        <p class="text-lg font-bold">$90.00</p>
+                        <p class="text-xs">100-700 pcs</p>
+                    </div>
+                    <div class="bg-gray-100 p-3 rounded-lg text-center">
+                        <p class="text-lg font-bold text-gray-900">$78.00</p>
+                        <p class="text-xs text-gray-500">700+ pcs</p>
+                    </div>
+                </div>
+
+                <div class="space-y-2 text-sm text-gray-700">
+                    <div class="flex"><span class="w-24 font-medium text-gray-500">Price:</span> <span class="font-bold">Negotiable</span></div>
+                    <div class="flex"><span class="w-24 font-medium text-gray-500">Type:</span> Classic shoes</div>
+                    <div class="flex"><span class="w-24 font-medium text-gray-500">Material:</span> Plastic material</div>
+                    <div class="flex"><span class="w-24 font-medium text-gray-500">Design:</span> Modern nice</div>
+                    <div class="flex pt-3"><span class="w-24 font-medium text-gray-500">Customization:</span> Customized logo and design custom packages</div>
+                    <div class="flex"><span class="w-24 font-medium text-gray-500">Protection:</span> <a href="#" class="text-primary-blue hover:underline">Refund Policy</a></div>
+                    <div class="flex"><span class="w-24 font-medium text-gray-500">Warranty:</span> 2 years full warranty</div>
+                </div>
+            </div>
+
+            <div class="lg:w-1/5 mt-6 lg:mt-0 bg-gray-50 p-4 rounded-lg border border-gray-200">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-primary-blue text-white rounded-full flex items-center justify-center text-xl font-bold mr-3">R</div>
+                    <div>
+                        <p class="text-sm text-gray-500">Supplier</p>
+                        <p class="font-semibold text-gray-800">Guanqi Trading LLC</p>
+                    </div>
+                </div>
+                <ul class="text-sm space-y-2 text-gray-600 mb-6">
+                    <li class="flex items-center">
+                        <i data-lucide="map-pin" class="w-4 h-4 mr-2 text-primary-blue"></i> Germany, Berlin
+                    </li>
+                    <li class="flex items-center">
+                        <i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-500"></i> Verified Seller
+                    </li>
+                    <li class="flex items-center">
+                        <i data-lucide="globe" class="w-4 h-4 mr-2 text-primary-blue"></i> Worldwide shipping
+                    </li>
+                </ul>
+
+                <button class="w-full bg-primary-blue text-white py-2.5 rounded-lg font-medium hover:bg-blue-700 transition duration-150 mb-3 flex items-center justify-center">
+                    <i data-lucide="mail" class="w-4 h-4 mr-2"></i> Send inquiry
+                </button>
+                <button class="w-full bg-white text-primary-blue border border-primary-blue py-2.5 rounded-lg font-medium hover:bg-blue-50 transition duration-150 mb-3">
+                    Seller's profile
+                </button>
+                <button class="w-full text-gray-500 py-2 text-sm flex items-center justify-center hover:text-primary-blue transition duration-150">
+                    <i data-lucide="bookmark" class="w-4 h-4 mr-2"></i> Save for later
+                </button>
+            </div>
+        </div>
+
+        <div class="mt-8 lg:flex lg:space-x-8">
+            
+            <div class="lg:w-3/4 bg-white p-6 rounded-lg shadow-lg">
+                
+                <div class="border-b border-gray-200 mb-6">
+                    <div class="flex space-x-6 text-base font-semibold text-gray-600">
+                        <button class="tab-button text-primary-blue border-b-2 border-primary-blue pb-3 focus:outline-none" data-tab="description">Description</button>
+                        <button class="tab-button border-b-2 border-transparent hover:border-gray-300 pb-3 focus:outline-none" data-tab="reviews">Reviews</button>
+                        <button class="tab-button border-b-2 border-transparent hover:border-gray-300 pb-3 focus:outline-none" data-tab="shipping">Shipping</button>
+                        <button class="tab-button border-b-2 border-transparent hover:border-gray-300 pb-3 focus:outline-none" data-tab="about-seller">About seller</button>
+                    </div>
+                </div>
+
+                <div id="tab-content">
+                    <div class="tab-pane active" id="description">
+                        <p class="text-gray-700 leading-relaxed mb-6">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed mb-8">
+                            Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-12 gap-y-3 text-sm text-gray-700">
+                            <div><span class="font-medium text-gray-500 w-24 inline-block">Model</span> <span class="font-semibold">#6786867</span></div>
+                            <div><span class="font-medium text-gray-500 w-24 inline-block">Style</span> <span class="font-semibold">Classic style</span></div>
+                            <div><span class="font-medium text-gray-500 w-24 inline-block">Certificate</span> <span class="font-semibold">ISO-898921212</span></div>
+                            <div><span class="font-medium text-gray-500 w-24 inline-block">Size</span> <span class="font-semibold">34mm x 450mm x 19mm</span></div>
+                            <div><span class="font-medium text-gray-500 w-24 inline-block">Memory</span> <span class="font-semibold">36GB RAM</span></div>
+                        </div>
+
+                        <div class="mt-8 space-y-2 text-gray-700">
+                            <div class="flex items-center text-sm">
+                                <i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i> Some great feature name here
+                            </div>
+                            <div class="flex items-center text-sm">
+                                <i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i> Lorem ipsum dolor sit amet, consectetur
+                            </div>
+                            <div class="flex items-center text-sm">
+                                <i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i> Duis aute irure dolor in reprehenderit
+                            </div>
+                            <div class="flex items-center text-sm">
+                                <i data-lucide="check" class="w-4 h-4 mr-2 text-green-500"></i> Some great feature name here
+                            </div>
+                        </div>
+
+                        <h3 class="text-xl font-bold text-gray-900 mt-10 mb-4 border-t pt-6">Related products</h3>
+                        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+                            <div class="bg-white p-2 rounded-lg text-center border hover:shadow-lg transition duration-150">
+                                <img src="images/wallet.png" onerror="this.onerror=null; this.src='https://placehold.co/150x150/f8f8f8/333333?text=Wallet';" alt="Related Product" class="mx-auto mb-2 rounded">
+                                <p class="text-sm font-medium text-gray-700 leading-tight">Xiaomi Redmi 8 Original</p>
+                                <p class="text-sm font-bold text-gray-900 mt-1">$32.00-$40.00</p>
+                            </div>
+                            <div class="bg-white p-2 rounded-lg text-center border hover:shadow-lg transition duration-150">
+                                <img src="images/smartwatch.png" onerror="this.onerror=null; this.src='https://placehold.co/150x150/f8f8f8/333333?text=Watch';" alt="Related Product" class="mx-auto mb-2 rounded">
+                                <p class="text-sm font-medium text-gray-700 leading-tight">Xiaomi Redmi 8 Original</p>
+                                <p class="text-sm font-bold text-gray-900 mt-1">$32.00-$40.00</p>
+                            </div>
+                            <div class="bg-white p-2 rounded-lg text-center border hover:shadow-lg transition duration-150">
+                                <img src="images/headphones.png" onerror="this.onerror=null; this.src='https://placehold.co/150x150/f8f8f8/333333?text=Headphones';" alt="Related Product" class="mx-auto mb-2 rounded">
+                                <p class="text-sm font-medium text-gray-700 leading-tight">Xiaomi Redmi 8 Original</p>
+                                <p class="text-sm font-bold text-gray-900 mt-1">$32.00-$40.00</p>
+                            </div>
+                            <div class="bg-white p-2 rounded-lg text-center border hover:shadow-lg transition duration-150">
+                                <img src="images/jeans.png" onerror="this.onerror=null; this.src='https://placehold.co/150x150/f8f8f8/333333?text=Shorts';" alt="Related Product" class="mx-auto mb-2 rounded">
+                                <p class="text-sm font-medium text-gray-700 leading-tight">Xiaomi Redmi 8 Original</p>
+                                <p class="text-sm font-bold text-gray-900 mt-1">$32.00-$40.00</p>
+                            </div>
+                            <div class="bg-white p-2 rounded-lg text-center border hover:shadow-lg transition duration-150">
+                                <img src="images/kettle.png" onerror="this.onerror=null; this.src='https://placehold.co/150x150/f8f8f8/333333?text=Kettle';" alt="Related Product" class="mx-auto mb-2 rounded">
+                                <p class="text-sm font-medium text-gray-700 leading-tight">Xiaomi Redmi 8 Original</p>
+                                <p class="text-sm font-bold text-gray-900 mt-1">$32.00-$40.00</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 bg-primary-blue text-white p-6 rounded-lg flex justify-between items-center flex-wrap">
+                            <div>
+                                <h4 class="text-xl font-bold">Super discount on more than 100 USD</h4>
+                                <p class="text-sm opacity-90 mt-1">Have you ever finally just write dummy info</p>
+                            </div>
+                            <button class="mt-4 sm:mt-0 bg-orange-500 hover:bg-orange-600 text-white font-semibold py-2 px-6 rounded-lg transition duration-150 shadow-md">
+                                Shop now
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane hidden" id="reviews">
+                        <p class="text-gray-700">Reviews content goes here...</p>
+                    </div>
+                    <div class="tab-pane hidden" id="shipping">
+                        <p class="text-gray-700">Shipping information goes here...</p>
+                    </div>
+                    <div class="tab-pane hidden" id="about-seller">
+                        <p class="text-gray-700">Information about the seller goes here...</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="lg:w-1/4 mt-8 lg:mt-0">
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <h3 class="text-lg font-bold text-gray-800 mb-4">You may like</h3>
+                    <div class="space-y-4">
+                        <a href="#" class="flex items-center hover:bg-gray-50 p-2 rounded-lg transition duration-150">
+                            <img src="images/blazer.png" onerror="this.onerror=null; this.src='https://placehold.co/60x60/f8f8f8/333333?text=Suit';" alt="Related Item" class="w-16 h-16 rounded-lg mr-3 object-cover">
+                            <div>
+                                <p class="text-sm text-gray-700 leading-tight">Men Blazers Sets Elegant Formal</p>
+                                <p class="text-sm font-bold text-gray-900">$7.00 - $99.50</p>
+                            </div>
+                        </a>
+                        <a href="#" class="flex items-center hover:bg-gray-50 p-2 rounded-lg transition duration-150">
+                            <img src="images/polo-shirt.png" onerror="this.onerror=null; this.src='https://placehold.co/60x60/f8f8f8/333333?text=Shirt';" alt="Related Item" class="w-16 h-16 rounded-lg mr-3 object-cover">
+                            <div>
+                                <p class="text-sm text-gray-700 leading-tight">Men Shirt Sleeve Polo Contrast</p>
+                                <p class="text-sm font-bold text-gray-900">$7.00 - $99.50</p>
+                            </div>
+                        </a>
+                        <a href="#" class="flex items-center hover:bg-gray-50 p-2 rounded-lg transition duration-150">
+                            <img src="images/smartwatch.png" onerror="this.onerror=null; this.src='https://placehold.co/60x60/f8f8f8/333333?text=Watch';" alt="Related Item" class="w-16 h-16 rounded-lg mr-3 object-cover">
+                            <div>
+                                <p class="text-sm text-gray-700 leading-tight">Apple Watch Series Space Gray</p>
+                                <p class="text-sm font-bold text-gray-900">$7.00 - $99.50</p>
+                            </div>
+                        </a>
+                        <a href="#" class="flex items-center hover:bg-gray-50 p-2 rounded-lg transition duration-150">
+                            <img src="images/socks.png" onerror="this.onerror=null; this.src='https://placehold.co/60x60/f8f8f8/333333?text=Socks';" alt="Related Item" class="w-16 h-16 rounded-lg mr-3 object-cover">
+                            <div>
+                                <p class="text-sm text-gray-700 leading-tight">Basketball Crew Socks Long Stuff</p>
+                                <p class="text-sm font-bold text-gray-900">$7.00 - $99.50</p>
+                            </div>
+                        </a>
+                        <a href="#" class="flex items-center hover:bg-gray-50 p-2 rounded-lg transition duration-150">
+                            <img src="images/tshrit.png" onerror="this.onerror=null; this.src='https://placehold.co/60x60/f8f8f8/333333?text=Backpack';" alt="Related Item" class="w-16 h-16 rounded-lg mr-3 object-cover">
+                            <div>
+                                <p class="text-sm text-gray-700 leading-tight">New Summer Men's castrol T-Shirts</p>
+                                <p class="text-sm font-bold text-gray-900">$7.00 - $99.50</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="mt-12 border-t border-gray-200 bg-white">
+        <div class="container mx-auto px-4 pt-10 pb-8 grid grid-cols-2 md:grid-cols-6 gap-8 text-gray-700">
+           <div class="col-span-2 md:col-span-2">
+                <a href="#" class="flex items-center text-xl font-bold text-primary-blue mb-4">
+                    <i data-lucide="package" class="w-6 h-6 mr-1"></i> Brand
+                </a>
+                <p class="text-sm mb-4">Best information about the company gies here but now lorem ipsum is</p>
+                <div class="flex space-x-3">
+                    <a href="#" class="w-8 h-8 flex items-center justify-center bg-gray-200 text-gray-600 rounded-full hover:bg-primary-blue hover:text-white transition duration-150"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+                    <a href="#" class="w-8 h-8 flex items-center justify-center bg-gray-200 text-gray-600 rounded-full hover:bg-primary-blue hover:text-white transition duration-150"><i data-lucide="twitter" class="w-4 h-4"></i></a>
+                    <a href="#" class="w-8 h-8 flex items-center justify-center bg-gray-200 text-gray-600 rounded-full hover:bg-primary-blue hover:text-white transition duration-150"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+                    <a href="#" class="w-8 h-8 flex items-center justify-center bg-gray-200 text-gray-600 rounded-full hover:bg-primary-blue hover:text-white transition duration-150"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+                    <a href="#" class="w-8 h-8 flex items-center justify-center bg-gray-200 text-gray-600 rounded-full hover:bg-primary-blue hover:text-white transition duration-150"><i data-lucide="youtube" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold text-gray-900 mb-3">About</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-primary-blue transition duration-150">About Us</a></li>
+                    <li><a href="#" class="hover:text-primary-blue transition duration-150">Find store</a></li>
+                    <li><a href="#" class="hover:text-primary-blue transition duration-150">Categories</a></li>
+                    <li><a href="#" class="hover:text-primary-blue transition duration-150">Blogs</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-gray-900 mb-3">Partnership</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-primary-blue transition duration-150">About Us</a></li>
+                    <li><a href="#" class="hover:text-primary-blue transition duration-150">Find store</a></li>
+                    <li><a href="#" class="hover:text-primary-blue transition duration-150">Categories</a></li>
+                    <li><a href="#" class="hover:text-primary-blue transition duration-150">Blogs</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-gray-900 mb-3">Information</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-primary-blue transition duration-150">Help Center</a></li>
+                    <li><a href="#" class="hover:text-primary-blue transition duration-150">Money Refund</a></li>
+                    <li><a href="#" class="hover:text-primary-blue transition duration-150">Shipping</a></li>
+                    <li><a href="#" class="hover:text-primary-blue transition duration-150">Contact us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-gray-900 mb-3">For users</h4>
+                <ul class="space-y-2 text-sm mb-6">
+                    <li><a href="#" class="hover:text-primary-blue transition duration-150">Login</a></li>
+                    <li><a href="#" class="hover:text-primary-blue transition duration-150">Register</a></li>
+                    <li><a href="#" class="hover:text-primary-blue transition duration-150">Settings</a></li>
+                    <li><a href="#" class="hover:text-primary-blue transition duration-150">My Orders</a></li>
+                </ul>
+                <h4 class="font-bold text-gray-900 mb-3">Get app</h4>
+                <div class="space-y-2">
+                    <img src="https://placehold.co/130x40/000/fff?text=App+Store" onerror="this.onerror=null; this.src='https://placehold.co/130x40/000/fff?text=App+Store';" alt="App Store" class="rounded-md">
+                    <img src="https://placehold.co/130x40/000/fff?text=Google+Play" onerror="this.onerror=null; this.src='https://placehold.co/130x40/000/fff?text=Google+Play';" alt="Google Play" class="rounded-md">
+                </div>
+            </div>
+        </div>
+        
+        <div class="border-t border-gray-200 py-4 text-sm text-gray-500">
+            <div class="container mx-auto px-4 flex justify-between items-center">
+                <p>&copy; 2023 Ecommerce.</p>
+                <div class="flex items-center space-x-2 cursor-pointer hover:text-gray-700 transition duration-150">
+                    <img src="https://flagcdn.com/us.svg" alt="English flag" class="w-5 h-3">
+                    <span>English</span>
+                    <i data-lucide="chevron-up" class="w-3 h-3"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        lucide.createIcons();
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const tabButtons = document.querySelectorAll('.tab-button');
+            const tabPanes = document.querySelectorAll('.tab-pane');
+
+            tabButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const targetTab = button.getAttribute('data-tab');
+
+                    tabButtons.forEach(btn => {
+                        btn.classList.remove('text-primary-blue', 'border-primary-blue');
+                        btn.classList.add('border-transparent', 'hover:border-gray-300');
+                    });
+                    tabPanes.forEach(pane => pane.classList.add('hidden'));
+
+                    button.classList.add('text-primary-blue', 'border-primary-blue');
+                    button.classList.remove('border-transparent', 'hover:border-gray-300');
+                    document.getElementById(targetTab).classList.remove('hidden');
+                });
+            });
+
+            const mainImage = document.getElementById('main-product-image');
+            const thumbnails = document.querySelectorAll('.thumbnail');
+
+            thumbnails.forEach(thumb => {
+                thumb.addEventListener('click', () => {
+                    mainImage.src = thumb.getAttribute('data-src');
+
+                    thumbnails.forEach(t => {
+                        t.classList.remove('border-primary-blue');
+                        t.classList.add('border-transparent');
+                    });
+                    thumb.classList.add('border-primary-blue');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
