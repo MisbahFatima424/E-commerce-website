@@ -1,1 +1,50 @@
+  <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #e4f9f7 0%, #d8f1f0 100%);
+            overflow: hidden;
+            position: relative;
+        }
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url('images/laptop-visuals.png');
+            background-size: cover;
+            background-position: right center;
+            opacity: 0.8;
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 30% 100%);
+        }
 
+        .cta-blue-bg {
+            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+            position: relative;
+            overflow: hidden;
+        }
+        .cta-blue-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url("");
+        }
+
+        .category-banner-1 {
+            background: linear-gradient(135deg, #f0f0d5 0%, #fff7d5 100%);
+        }
+        .category-banner-2 {
+            background: linear-gradient(135deg, #e4f0f9 0%, #f0f5fa 100%);
+        }
+        .custom-blue {
+            background-color: #3b82f6;
+        }
+</style>
